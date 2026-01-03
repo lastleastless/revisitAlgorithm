@@ -1,0 +1,7 @@
+﻿  source.cpp
+C:\Users\MSI\Desktop\Bakjoon\dynamicProgramming\ex2\ex2\source.cpp(20,12): warning C4244: '초기화 중': '_Ty2'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\MSI\Desktop\Bakjoon\dynamicProgramming\ex2\ex2\source.cpp(20,12): warning C4244:         with
+C:\Users\MSI\Desktop\Bakjoon\dynamicProgramming\ex2\ex2\source.cpp(20,12): warning C4244:         [
+C:\Users\MSI\Desktop\Bakjoon\dynamicProgramming\ex2\ex2\source.cpp(20,12): warning C4244:             _Ty2=LL
+C:\Users\MSI\Desktop\Bakjoon\dynamicProgramming\ex2\ex2\source.cpp(20,12): warning C4244:         ]
+  ex2.vcxproj -> C:\Users\MSI\Desktop\Bakjoon\dynamicProgramming\ex2\x64\Debug\ex2.exe
